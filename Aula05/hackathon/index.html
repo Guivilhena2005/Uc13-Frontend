@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Code Minas - Inscrição</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hackathon Code Minas</h1>
+        <p>Inscreva sua equipe para o evento de programação de 24 horas!</p>
+    </header>
+
+    <main>
+
+        <h2>Formulário de inscrição</h2>
+
+        <form method="post">
+
+            <fieldset>
+                <legend>Dados da equipe</legend>
+
+                <div>
+                    <label for="equipe">Nome da equipe</label>
+                    <input type="text" id="equipe" name="equipe" required>
+                </div>
+
+                <div>
+                    <label for="integrantes">Quantidade de integrantes</label>
+                    <input type="number" id="integrantes" name="integrantes"
+                        min="2" max="5" required>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados do líder</legend>
+
+                <div>
+                    <label for="lider">Nome completo do líder</label>
+                    <input type="text" id="lider" name="lider" required>
+                </div>
+
+                <div>
+                    <label for="email">E-mail para contato</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="telefone">Telefone para contato</label>
+                    <input type="tel" id="telefone" name="telefone"
+                        placeholder="(31) 99999-9999" required>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Informações do projeto</legend>
+
+                <div>
+                    <label for="area">Área do projeto</label>
+
+                    <select id="area" name="area" required>
+                        <option value="">Selecione uma área</option>
+                        <option value="educacao">Educação</option>
+                        <option value="saude">Saúde</option>
+                        <option value="meio-ambiente">Meio ambiente</option>
+                        <option value="mobilidade">Mobilidade</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="resumo">Resumo da ideia do projeto</label>
+                    <textarea id="resumo" name="resumo"
+                        rows="5" minlength="30" required></textarea>
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Acessibilidade no evento</legend>
+
+                <p>Alguém da equipe precisa de recursos de acessibilidade no local?</p>
+
+                <div>
+                    <input type="radio" id="acessibilidade-sim"
+                        name="acessibilidade" value="sim" required>
+                    <label for="acessibilidade-sim">Sim</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="acessibilidade-nao"
+                        name="acessibilidade" value="nao">
+                    <label for="acessibilidade-nao">Não</label>
+                </div>
+
+                <div>
+                    <label for="detalhes">Se sim, informe quais recursos são necessários</label>
+                    <textarea id="detalhes" name="detalhes" rows="3"></textarea>
+                </div>
+
+            </fieldset>
+
+            <button type="submit">Enviar inscrição</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Hackathon Code Minas - 2026</p>
+    </footer>
+
+</body>
+
+</html>
