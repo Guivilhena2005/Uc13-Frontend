@@ -1,0 +1,88 @@
+
+/* CORES DO SITE */
+:root {
+    --cor-primaria: #1D4ED8;
+    --cor-fundo: #EFF6FF;
+    --cor-texto: #333333;
+    --cor-botao: green;
+}
+
+/* CONFIGURAÇÃO GERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MENU */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* CONTEÚDO */
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* TÍTULOS */
+h1, h2, h3 {
+    color: var(--cor-primaria);
+}
+
+/* ARTIGOS */
+article {
+    background-color: #DBEAFE;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* PRIMEIRA REGRA */
+#cursos a {
+    color: blue;
+}
+
+/* SEGUNDA REGRA */
+.matricula {
+    color: green;
+}
+
+/* TERCEIRA REGRA */
+a.botao {
+    color: purple;
+}
+
+/* CORREÇÃO DA ESPECIFICIDADE */
+#cursos .matricula {
+    color: white;
+    background-color: var(--cor-botao);
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

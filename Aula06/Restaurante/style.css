@@ -1,0 +1,28 @@
+
+:root {
+    --cor-primaria: #9a3412;
+    --cor-fundo: #fff7ed;
+    --cor-destaque: #ea580c;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+}
+
+h1 {
+    color: var(--cor-primaria);
+}
+
+header {
+    background-color: var(--cor-primaria);
+}
+
+#cardapio p {
+    color: #333333;
+}
+
+#cardapio .prato-do-dia {
+    color: var(--cor-destaque);
+    font-weight: 700;
+}

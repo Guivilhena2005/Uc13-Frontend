@@ -1,0 +1,73 @@
+
+/* Cores principais do site */
+:root {
+    --cor-primaria: #1E5631;
+    --cor-secundaria: #DFF0D8;
+    --cor-fundo: #F5F5F5;
+    --cor-texto: #333333;
+}
+
+/* Estilo geral */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Links do menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Links gerais */
+a {
+    color: var(--cor-primaria);
+}
+
+/* Conteúdo principal */
+main {
+    padding: 20px;
+}
+
+/* Seções e artigos */
+section, article {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Títulos */
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}

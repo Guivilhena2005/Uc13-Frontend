@@ -1,0 +1,29 @@
+:root {
+    --cor-primaria: #7c4ale;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #1f2937;
+    --fonte-principal: "Poppins", Arial, sans-serif;
+}
+
+* { 
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+} 
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-primaria);
+    text-color: white;
+}
+
+link {
+    text-decoration: none;
+    color: white;
+}

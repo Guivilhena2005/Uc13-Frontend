@@ -1,0 +1,81 @@
+
+/* PALETA DE CORES */
+:root {
+    --cor-primaria: #B93800;
+    --cor-secundaria: #17212B;
+    --cor-fundo: #FFF8F0;
+    --cor-destaque: #FDE7D5;
+    --cor-texto: #17212B;
+}
+
+/* ESTILO GERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* TÍTULOS */
+h1, h2, h3 {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* NAVEGAÇÃO */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* LINKS */
+a {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: var(--cor-fundo);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* DESTAQUES */
+article {
+    background-color: var(--cor-destaque);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
