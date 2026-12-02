@@ -1,0 +1,97 @@
+
+:root {
+    --cor-primaria: #9a3412;
+    --cor-fundo: #fff7ed;
+    --cor-destaque: #ea580c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: #333333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Conteúdo principal */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+}
+
+#cardapio p {
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+#cardapio .prato-do-dia {
+    color: var(--cor-destaque);
+    font-weight: 700;
+}
+
+/* Imagem do cardápio */
+#cardapio img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Links */
+a {
+    color: var(--cor-primaria);
+}
+
+a:hover {
+    color: var(--cor-destaque);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

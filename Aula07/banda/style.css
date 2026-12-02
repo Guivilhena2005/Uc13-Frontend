@@ -1,0 +1,184 @@
+
+/* ===== Variáveis de cores e fontes ===== */
+
+:root {
+    --cor-fundo: #101014;
+    --cor-superficie: #1b1b22;
+    --cor-texto: #f5f5f5;
+    --cor-texto-suave: #d1d1d8;
+    --cor-destaque: #ff6b35;
+    --cor-borda: #44444f;
+
+    --fonte-texto: "Roboto", Arial, sans-serif;
+    --fonte-titulos: "Oswald", Arial, sans-serif;
+}
+
+/* ===== Configurações gerais ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-texto);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-destaque);
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+p {
+    color: var(--cor-texto);
+}
+
+/* ===== Links ===== */
+
+a {
+    color: var(--cor-destaque);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover,
+a:focus {
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid var(--cor-destaque);
+    outline-offset: 4px;
+}
+
+/* ===== Cabeçalho ===== */
+
+header {
+    background-color: var(--cor-superficie);
+    border-bottom: 2px solid var(--cor-destaque);
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+/* ===== Agenda de shows ===== */
+
+.show {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.show-data {
+    font-weight: bold;
+}
+
+.show-local {
+    color: var(--cor-texto-suave);
+}
+
+.show a {
+    margin-left: auto;
+}
+
+/* ===== Galeria ===== */
+
+.galeria-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.galeria-container figure {
+    flex: 1 1 250px;
+    max-width: 100%;
+    background-color: var(--cor-superficie);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.galeria-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: var(--cor-texto-suave);
+}
+
+/* ===== Spotify ===== */
+
+#spotify {
+    background-color: var(--cor-superficie);
+}
+
+/* ===== Rodapé ===== */
+
+footer {
+    padding: 24px 0;
+    text-align: center;
+    border-top: 1px solid var(--cor-borda);
+}
+
+/* ===== Ajustes para telas pequenas ===== */
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .show {
+        align-items: flex-start;
+    }
+}
