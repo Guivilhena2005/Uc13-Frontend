@@ -1,0 +1,161 @@
+/* CONFIGURAÇÃO GERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EFF6FF;
+    color: #333333;
+    margin: 0;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #1D4ED8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+}
+
+/* CONTEÚDO */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #1D4ED8;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.grupo-campos {
+    display: flex;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 7px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* OPÇÕES DE NÍVEL E TURNO */
+fieldset {
+    border: 1px solid #1D4ED8;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+legend {
+    color: #1D4ED8;
+    font-weight: bold;
+}
+
+.opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.opcoes label {
+    font-weight: normal;
+}
+
+/* BOTÃO */
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+}
+
+button {
+    background-color: #1D4ED8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1E40AF;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #1D4ED8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* CELULAR */
+@media (max-width: 767px) {
+    .grupo-campos {
+        flex-direction: column;
+    }
+
+    .acoes {
+        justify-content: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* IDENTIDADE VISUAL DO FORMULÁRIO */
+#matricula h2 {
+    color: var(--cor-primaria);
+}
+
+#matricula .btn-primary {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+}
+
+#matricula .btn-primary:hover {
+    background-color: #1E40AF;
+    border-color: #1E40AF;
+}
+
+#matricula .form-control:focus,
+#matricula .form-select:focus {
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.2);
+}

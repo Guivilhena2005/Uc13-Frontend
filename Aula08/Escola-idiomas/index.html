@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Escola de Idiomas Fala Mundo - Cursos de Inglês, Espanhol e Libras.">
+
+    <title>Fala Mundo - Escola de Idiomas</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+    <header>
+        <h1>Escola de Idiomas Fala Mundo</h1>
+        <p>Aprenda novos idiomas e descubra o mundo!</p>
+
+        <nav>
+            <a href="#cursos">Cursos</a>
+            <a href="#horarios">Horários</a>
+            <a href="#professores">Professores</a>
+            <a href="#duvidas">Dúvidas</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="cursos">
+            <h2>Nossos Cursos</h2>
+
+            <article>
+                <h3>Inglês</h3>
+                <p>Aprenda inglês do básico ao avançado.</p>
+                <p>Níveis: Iniciante, Intermediário e Avançado.</p>
+            </article>
+
+            <article>
+                <h3>Espanhol</h3>
+                <p>Aprenda a falar espanhol e conhecer novas culturas.</p>
+                <p>Níveis: Iniciante, Intermediário e Avançado.</p>
+            </article>
+
+            <article>
+                <h3>Libras</h3>
+                <p>Aprenda a Língua Brasileira de Sinais.</p>
+                <p>Níveis: Iniciante e Intermediário.</p>
+            </article>
+
+            <a href="#matricula" class="botao matricula">
+                Matricule-se
+            </a>
+        </section>
+
+        <section id="horarios">
+            <h2>Horários das Aulas</h2>
+
+            <p>Inglês: Segunda e quarta, das 18h às 19h30.</p>
+            <p>Espanhol: Terça e quinta, das 18h às 19h30.</p>
+            <p>Libras: Sábado, das 9h às 11h.</p>
+        </section>
+
+        <section id="professores">
+            <h2>Nossos Professores</h2>
+
+            <article>
+                <h3>Ana Martins</h3>
+                <p>Professora de Inglês.</p>
+            </article>
+
+            <article>
+                <h3>Carlos Mendes</h3>
+                <p>Professor de Espanhol.</p>
+            </article>
+
+            <article>
+                <h3>Mariana Costa</h3>
+                <p>Professora de Libras.</p>
+            </article>
+        </section>
+
+        <section id="duvidas">
+            <h2>Dúvidas</h2>
+            <p>Entre em contato para conhecer nossos cursos!</p>
+        </section>
+
+       <section id="matricula" class="container my-5">
+    <div class="bg-white p-4 rounded shadow-sm">
+
+        <h2 class="mb-2">Faça sua matrícula</h2>
+        <p class="mb-4">Comece hoje mesmo a aprender um novo idioma!</p>
+
+        <form action="#" method="get">
+
+            <!-- NOME E E-MAIL -->
+            <div class="row g-3 mb-3">
+
+                <div class="col-12 col-md-6">
+                    <label for="nome" class="form-label">Nome completo:</label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="nome"
+                        name="nome"
+                        required
+                    >
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <label for="email" class="form-label">E-mail:</label>
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <!-- IDIOMA -->
+            <div class="mb-3">
+                <label for="idioma" class="form-label">
+                    Qual idioma deseja estudar?
+                </label>
+
+                <select class="form-select" id="idioma" name="idioma" required>
+                    <option value="">Selecione um idioma</option>
+                    <option value="ingles">Inglês</option>
+                    <option value="espanhol">Espanhol</option>
+                    <option value="frances">Francês</option>
+                    <option value="libras">Libras</option>
+                </select>
+            </div>
+
+            <!-- NÍVEL -->
+            <fieldset class="border rounded p-3 mb-3">
+                <legend class="float-none w-auto px-2 fs-6 fw-bold">
+                    Qual é o seu nível?
+                </legend>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="radio"
+                        id="nunca-estudei"
+                        name="nivel"
+                        value="nunca-estudei"
+                        required
+                    >
+                    <label class="form-check-label" for="nunca-estudei">
+                        Nunca estudei
+                    </label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="radio"
+                        id="basico"
+                        name="nivel"
+                        value="basico"
+                    >
+                    <label class="form-check-label" for="basico">
+                        Básico
+                    </label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="radio"
+                        id="intermediario"
+                        name="nivel"
+                        value="intermediario"
+                    >
+                    <label class="form-check-label" for="intermediario">
+                        Intermediário
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- TURNOS -->
+            <fieldset class="border rounded p-3 mb-4">
+                <legend class="float-none w-auto px-2 fs-6 fw-bold">
+                    Quais turnos você pode estudar?
+                </legend>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="manha"
+                        name="turno"
+                        value="manha"
+                    >
+                    <label class="form-check-label" for="manha">
+                        Manhã
+                    </label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="tarde"
+                        name="turno"
+                        value="tarde"
+                    >
+                    <label class="form-check-label" for="tarde">
+                        Tarde
+                    </label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="noite"
+                        name="turno"
+                        value="noite"
+                    >
+                    <label class="form-check-label" for="noite">
+                        Noite
+                    </label>
+                </div>
+            </fieldset>
+
+            <!-- BOTÃO -->
+            <div class="text-end">
+                <button type="submit" class="btn btn-primary">
+                    Quero minha aula grátis
+                </button>
+            </div>
+
+        </form>
+
+        <!-- ALERTA DE EXEMPLO FIXO -->
+        <div class="alert alert-success mt-4 mb-0" role="alert">
+            Inscrição recebida! Enviamos os detalhes para o seu e-mail.
+        </div>
+
+    </div>
+</section>
+
+        
+
+    </main>
+
+    <footer>
+        <p>Escola de Idiomas Fala Mundo</p>
+        <p>Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

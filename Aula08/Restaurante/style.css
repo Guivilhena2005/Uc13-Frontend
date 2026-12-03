@@ -1,0 +1,97 @@
+:root {
+    --cor-primaria: #9a3412;
+    --cor-fundo: #fff7ed;
+    --cor-destaque: #ea580c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: #333333;
+}
+
+/* Menu */
+.navbar {
+    background-color: var(--cor-primaria);
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #ffedd5;
+}
+
+.navbar .nav-link {
+    color: white;
+}
+
+.navbar .nav-link:hover {
+    color: #ffedd5;
+}
+
+/* Ícone do menu para fundo escuro */
+.navbar .navbar-toggler {
+    border-color: white;
+}
+
+.navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Títulos */
+h1,
+h2 {
+    color: var(--cor-primaria);
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+/* Pratos */
+.prato {
+    height: 100%;
+    padding: 24px;
+    background-color: white;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 8px;
+}
+
+.prato h2 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.prato p {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Contato */
+#contato {
+    background-color: white;
+    padding: 24px;
+    border: 2px solid var(--cor-primaria);
+    border-radius: 8px;
+}
+
+a {
+    color: var(--cor-primaria);
+}
+
+a:hover {
+    color: var(--cor-destaque);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: white;
+}
