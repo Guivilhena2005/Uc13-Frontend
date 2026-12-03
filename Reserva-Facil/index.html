@@ -9,48 +9,65 @@
 balcão."
     />
     <title>ReservaFácil — Reserva de salas de estudo</title>
-    <link rel="stylesheet" href="style.css" />
-</head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+crossorigin="anonymous"></head>
+    <link rel="stylesheet" href="style.css"
 <body>
     <header>
-        <div class="container">
-    <p>ReservaFácil</p>
-    <nav>
-        <ul>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#demonstracao">Demonstração</a></li>
-        <li><a href="#contato">Contato</a></li>
-        </ul>
-    </nav>
-        </div>
+<nav class="navbar navbar-expand-md navbar-dark"> 
+  <div class="container"> 
+    <a class="navbar-brand" href="#hero">ReservaFácil</a> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu
+principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir o menu"> 
+      <span class="navbar-toggler-icon"></span> 
+    </button> 
+    <div class="collapse navbar-collapse" id="menu-principal"> 
+      <ul class="navbar-nav ms-auto"> 
+        <li class="nav-item"><a class="nav-link" href="#funcionalidades">Funcionalidades</a></li> 
+        <li class="nav-item"><a class="nav-link" href="#demonstracao">Demonstração</a></li> 
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li> 
+      </ul> 
+    </div> 
+  </div> 
+</nav>
     </header>
 
     <main>
-    <!-- SEÇÃO: HERO -->
-    <section id="hero">
-        <div class="container">
-            <div class="hero-texto"
-        <h1>ReservaFácil</h1>
-        <p>
-        Reserve salas de estudo em segundos,<strong> sem planilha </strong> e <em>sem fila no
-        balcão.</em>
-        <a href="#funcionalidades" class="cta">Saiba mais</a>
-        <div>
-        <img src="img/hero-reserva.png" alt="Celular mostrando a confirmação de uma reserva da Sala 2, das 9h 
-às 11h" width="600" height="450" class="hero-imagem">    
-        </div>
-    </section>
 
-    <!-- SEÇÃO: FUNCIONALIDADES -->
-    <section id="funcionalidades">
-        <h2>Funcionalidades</h2>
-        <ul>
-            <li><strong>Agenda em tempo real:</strong> veja quais salas estão disponíveis em cada horário.</li>
-            <li><strong>Reserva em dois cliques:</strong> escolha a sala , horario e pronto</li>
-            <li><strong>Lembretes por e-mail:</strong> um aviso antes de a sua reserva começar.</li> 
-            <li><strong>Cancelamento fácil:</strong> desistiu? Libere a sala para outra pessoa.</li>
-        </ul>
-    </section>
+<!-- SEÇÃO: HERO --> 
+<section id="hero" class="py-5"> 
+  <div class="container"> 
+    <div class="row align-items-center g-4"> 
+      <div class="col-12 col-md-6"> 
+        <h1>ReservaFácil</h1> 
+        <p class="lead">Reserve salas de estudo em segundos, <strong>sem planilha</strong> e <em>sem fila 
+no balcão</em>.</p> 
+        <a href="#funcionalidades" class="btn btn-primary btn-lg cta">Saiba mais</a> 
+        <a href="#demonstracao" class="btn btn-outline-dark btn-lg">Ver as telas</a> 
+      </div> 
+      <div class="col-12 col-md-6"> 
+        <img src="img/hero-reserva.png" alt="Celular mostrando a confirmação de uma reserva da Sala 2, 
+das 9h às 11h" width="600" height="450" class="img-fluid rounded-4"> 
+      </div> 
+    </div> 
+  </div> 
+</section>
+
+<!-- SEÇÃO: FUNCIONALIDADES --> 
+<section id="funcionalidades" class="py-5"> 
+  <div class="container"> 
+    <h2 class="mb-4">Funcionalidades</h2> 
+    <div class="row g-4"> 
+      <div class="col-12 col-md-6 col-lg-4"> 
+        <div class="card h-100"> 
+          <div class="card-body"> 
+            <h3 class="card-title h5">Agenda em tempo real <span class="badge text-bg
+warning">Popular</span></h3> 
+            <p class="card-text">Veja quais salas estão livres em cada horário.</p> 
+          </div> 
+        </div> 
+      </div> 
 
     <!-- SEÇÃO: DEMONSTRAÇÃO -->
     <section id="demonstracao">
@@ -123,6 +140,11 @@ autocomplete="tel" placeholder="(31) 99999-9999">
     <p>Grupo Exemplo — UC 13, SENAC Minas Gerais, 2026.</p> 
     </div> 
 </div> 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+crossorigin="anonymous"></script> 
+
 </footer>
 </body>
 </html>

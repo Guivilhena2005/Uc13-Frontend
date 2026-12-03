@@ -1,214 +1,81 @@
-
+/* Fonte do Google Fonts: Poppins, nos pesos normal (400), seminegrito (600) e negrito (700) */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
 
+/* ===================================================================== 
+    O Bootstrap cuida da estrutura e da responsividade. 
+   Este arquivo cuida da IDENTIDADE: cores, fonte e detalhes próprios. 
+   Ele é ligado DEPOIS do Bootstrap, para vencer as disputas de mesma 
+   especificidade (cascata). 
+   ===================================================================== */
+
+/* ===== Variáveis: a paleta e a tipografia do ReservaFácil ===== */
 :root {
     --cor-primaria: #1e3a8a;
+    --cor-primaria-escura: #172d6b;
     --cor-secundaria: #fbbf24;
     --cor-fundo: #f8fafc;
     --cor-texto: #1f2937;
     --fonte-principal: "Poppins", Arial, sans-serif;
-    --fonte-tamanho: 16px;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
+/* ===== Base ===== */
 body {
     font-family: var(--fonte-principal);
-    font-size: var(--fonte-tamanho);
     color: var(--cor-texto);
     background-color: var(--cor-fundo);
-    line-height: 1.6;
 }
 
-h1, h2 {
+h1,
+h2 {
     color: var(--cor-primaria);
-    line-height: 1.2;
+    font-weight: 700;
 }
 
-header {
+strong {
+    font-weight: 700;
+}
+
+/* ===== Barra de navegação ===== */
+.navbar {
     background-color: var(--cor-primaria);
-    padding: 16px 0;
 }
 
-nav ul {
-    display: flex;
-    gap: 24px;
-    list-style: none;
+.navbar-brand {
+    font-weight: 700;
 }
 
-nav a {
+.navbar .nav-link {
     color: #ffffff;
-    text-decoration: none;
 }
 
-nav a:hover,
-nav a:focus {
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
     color: var(--cor-secundaria);
-    text-decoration: underline;
+}
+
+/* ===== Botão primário na cor do ReservaFácil ===== */
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria-escura);
+    --bs-btn-hover-border-color: var(--cor-primaria-escura);
+    --bs-btn-active-bg: var(--cor-primaria-escura);
 }
 
 /* ===== Seções ===== */
-main section {
-    padding: 48px 0;
+#hero {
+    background-color: #e0e7ff;
 }
 
-main ul {
-    padding-left: 24px;
-}
-
-.cta {
-    color: var(--cor-primaria);
-    font-weight: 600;
-}
-
-/* ===== Container ===== */
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 16px;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-/* ===== Cabeçalho ===== */
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-}
-
-/* ===== Hero ===== */
-#hero .container {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 32px;
-}
-
-.hero-texto,
-.hero-imagem {
-    flex: 1 1 300px;
-    min-width: 0;
-}
-
-.hero-texto p {
-    margin: 12px 0 20px;
-}
-
-.hero-imagem {
-    border-radius: 16px;
-}
-
-/* ===== Funcionalidades ===== */
-#funcionalidades ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    list-style: none;
-    padding-left: 0;
-    margin-top: 24px;
-}
-
-#funcionalidades li {
-    flex: 1 1 240px;
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
+.card {
     border-radius: 12px;
-    padding: 20px;
-}
-
-/* ===== Demonstração ===== */
-.galeria {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 24px;
-}
-
-.galeria img {
-    flex: 1 1 280px;
-    min-width: 0;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-}
-
-/* ===== Formulário ===== */
-form {
-    max-width: 600px;
-    margin-top: 24px;
-}
-
-form div {
-    margin-bottom: 16px;
-}
-
-label {
-    display: block;
-    font-weight: 600;
-    margin-bottom: 4px;
-}
-
-input,
-select,
-textarea {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    font: inherit;
-}
-
-.campo-termos {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.campo-termos input {
-    width: auto;
-}
-
-.campo-termos label {
-    margin-bottom: 0;
-    font-weight: 400;
-}
-
-button {
-    padding: 12px 24px;
-    border: none;
-    border-radius: 8px;
-    background-color: var(--cor-primaria);
-    color: #ffffff;
-    font: inherit;
-    font-weight: 600;
-    cursor: pointer;
 }
 
 /* ===== Rodapé ===== */
 footer {
     background-color: var(--cor-primaria);
     color: #ffffff;
-    padding: 32px 0;
-}
-
-footer .container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 24px;
-}
-
-footer ul {
-    list-style: none;
 }
 
 footer a {
