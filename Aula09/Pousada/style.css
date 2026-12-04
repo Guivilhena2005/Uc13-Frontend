@@ -1,0 +1,222 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+    --cor-primaria: #245b49;
+    --cor-primaria-escura: #173f33;
+    --cor-secundaria: #d9ad65;
+    --cor-fundo: #f7f8f3;
+    --cor-texto: #303b35;
+    --fonte-principal: "Poppins", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--cor-primaria);
+}
+
+.navbar {
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+.navbar .nav-link:hover {
+    color: var(--cor-secundaria);
+}
+
+.btn-primary {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+    padding: 12px 24px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--cor-primaria-escura);
+    border-color: var(--cor-primaria-escura);
+}
+
+#inicio {
+    padding: 70px 0;
+    background-color: #e8efe8;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.hero-texto,
+.hero-imagem {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.hero-texto h1 {
+    color: var(--cor-primaria-escura);
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.hero-texto p {
+    margin-bottom: 24px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.destaque {
+    color: #9a7135;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+#acomodacoes {
+    padding: 70px 0;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.titulo-secao h2,
+.reserva-texto h2 {
+    color: var(--cor-primaria-escura);
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--cor-primaria);
+    font-weight: 600;
+}
+
+#reserva {
+    padding: 70px 0;
+    background-color: #e8efe8;
+}
+
+.reserva-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.reserva-texto {
+    flex: 1 1 250px;
+}
+
+.formulario {
+    flex: 1 1 400px;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.form-check-input:checked {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+}
+
+footer {
+    background-color: var(--cor-primaria-escura);
+    color: #ffffff;
+    padding: 40px 0 16px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer h3,
+footer h4 {
+    color: var(--cor-secundaria);
+    font-weight: 600;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 16px;
+    margin: 24px 0 0;
+}
+
+@media (max-width: 768px) {
+    #inicio,
+    #acomodacoes,
+    #reserva {
+        padding: 45px 0;
+    }
+
+    .hero-imagem img {
+        height: 280px;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+}

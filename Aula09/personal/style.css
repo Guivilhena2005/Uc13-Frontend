@@ -1,0 +1,151 @@
+
+/* PALETA DE CORES */
+:root {
+    --cor-primaria: #B93800;
+    --cor-secundaria: #17212B;
+    --cor-fundo: #FFF8F0;
+    --cor-destaque: #FDE7D5;
+    --cor-texto: #17212B;
+}
+
+/* ESTILO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* NAVEGAÇÃO */
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* LINKS */
+a {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+section {
+    background-color: var(--cor-fundo);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* TIPOS DE TREINO */
+#treinos article {
+    background-color: var(--cor-destaque);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* PLANOS COM BOOTSTRAP */
+#planos .card-title { color: var(--cor-secundaria); }
+#planos .preco { color: var(--cor-primaria); font-size: 1.5rem; font-weight: bold; }
+#planos .preco span { font-size: .875rem; font-weight: normal; }
+#planos .card-destaque { border: 3px solid var(--cor-primaria); box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+#planos .selo-mais-vendido { background: var(--cor-primaria); color: white; }
+#planos .btn-marina { background: var(--cor-primaria); border-color: var(--cor-primaria); color: white; }
+#planos .btn-marina:hover { background: var(--cor-secundaria); border-color: var(--cor-secundaria); color: white; }
+/* DESTAQUE DO PLANO PLUS */
+.plano-destaque {
+    border: 4px solid var(--cor-primaria);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.mais-vendido {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 8px;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* BOTÃO DOS PLANOS */
+.plano a {
+    display: block;
+    margin-top: auto;
+    padding: 12px;
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.plano a:hover {
+    background-color: var(--cor-secundaria);
+}
+
+/* RODAPÉ */
+footer {
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .planos-container {
+        flex-direction: column;
+    }
+
+    .plano-destaque {
+        order: -1;
+    }
+}

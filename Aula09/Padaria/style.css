@@ -1,0 +1,85 @@
+
+:root {
+    --cor-primaria: #7c4a1e;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #1f2937;
+    --fonte-principal: "Poppins", Arial, sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral */
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+}
+
+.navbar {
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-brand:hover {
+    color: #fdf6ec;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: #fdf6ec;
+    text-decoration: underline;
+}
+
+/* Seções */
+main section {
+    padding: 48px 0;
+}
+
+/* Links */
+a {
+    color: var(--cor-primaria);
+}
+
+/* Produtos */
+#produtos .card {
+    height: 100%;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background-color: white;
+}
+
+#produtos .card-title {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+#produtos .card-body {
+    padding: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 24px 0;
+}
