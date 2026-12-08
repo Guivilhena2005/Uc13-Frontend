@@ -1,0 +1,121 @@
+
+/* Fonte do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: #f5f5f5;
+    font-family: 'Roboto', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+}
+
+h1,
+h2 {
+    color: #d4a017;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 15px;
+}
+
+nav a {
+    color: #d4a017;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* Alerta */
+.alert {
+    color: #111111;
+}
+
+/* Cartões dos serviços */
+.servico {
+    width: 100%;
+    max-width: 480px;
+    padding: 24px;
+    margin: 0 auto 16px;
+    border: 2px solid #d4a017;
+    border-radius: 8px;
+    background-color: #1c1c1c;
+    color: #f5f5f5;
+}
+
+/* Nome dos serviços */
+.servico dt {
+    color: #d4a017;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Preços */
+.preco {
+    color: #d4a017;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Informações dos serviços */
+.servico dd {
+    margin-top: 10px;
+}
+
+.servico p {
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* Badge */
+.badge {
+    margin-bottom: 12px;
+}
+
+/* Botão do WhatsApp */
+.btn-warning {
+    background-color: #d4a017;
+    border-color: #d4a017;
+    color: #111111;
+    font-weight: bold;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+    background-color: #b88912;
+    border-color: #b88912;
+    color: #111111;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+    border-top: 1px solid #d4a017;
+    text-align: center;
+}
+
+/* Ajustes para telas pequenas */
+@media (max-width: 576px) {
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

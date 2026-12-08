@@ -1,0 +1,17 @@
+
+#inicio {
+    background-color: pink;
+}
+
+.destaque {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+.produtos li:nth-child(odd) {
+    background-color: #eeeeee;
+}
+
+h1, h2 {
+    font-family: Arial, sans-serif;
+}

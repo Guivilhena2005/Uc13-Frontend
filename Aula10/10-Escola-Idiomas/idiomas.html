@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inscreva-se para uma aula experimental gratuita na Escola de Idiomas Fala Mundo.">
+    <title>Aula Experimental - Fala Mundo</title>
+</head>
+<body>
+
+    <header>
+        <h1>Escola de Idiomas Fala Mundo</h1>
+        <p>Inscreva-se para uma aula experimental gratuita!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Faça sua inscrição</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </p>
+
+                <p>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="idioma">Qual idioma deseja estudar?</label>
+                    <select id="idioma" name="idioma" required>
+                        <option value="">Selecione um idioma</option>
+                        <option value="ingles">Inglês</option>
+                        <option value="espanhol">Espanhol</option>
+                        <option value="frances">Francês</option>
+                        <option value="libras">Libras</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Qual é o seu nível?</legend>
+
+                    <input type="radio" id="nunca-estudei" name="nivel" value="nunca-estudei" required>
+                    <label for="nunca-estudei">Nunca estudei</label>
+
+                    <input type="radio" id="basico" name="nivel" value="basico">
+                    <label for="basico">Básico</label>
+
+                    <input type="radio" id="intermediario" name="nivel" value="intermediario">
+                    <label for="intermediario">Intermediário</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quais turnos você pode estudar?</legend>
+
+                    <input type="checkbox" id="manha" name="turno" value="manha">
+                    <label for="manha">Manhã</label>
+
+                    <input type="checkbox" id="tarde" name="turno" value="tarde">
+                    <label for="tarde">Tarde</label>
+
+                    <input type="checkbox" id="noite" name="turno" value="noite">
+                    <label for="noite">Noite</label>
+                </fieldset>
+
+                <button type="submit">Quero minha aula grátis</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Escola de Idiomas Fala Mundo</p>
+        <p>Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
