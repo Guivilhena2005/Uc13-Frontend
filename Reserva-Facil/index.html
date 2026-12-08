@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
-<>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
@@ -13,15 +13,14 @@ balcão."
 integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
 crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
 <nav class="navbar navbar-expand-md navbar-dark"> 
   <div class="container"> 
     <a class="navbar-brand" href="#hero">ReservaFácil</a> 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu
-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir o menu"> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir o menu"> 
       <span class="navbar-toggler-icon"></span> 
     </button> 
     <div class="collapse navbar-collapse" id="menu-principal"> 
@@ -29,7 +28,8 @@ principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abri
         <li class="nav-item"><a class="nav-link" href="#funcionalidades">Funcionalidades</a></li> 
         <li class="nav-item"><a class="nav-link" href="#demonstracao">Demonstração</a></li> 
         <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li> 
-      </ul> 
+      </ul>
+      <button id="botao-tema" class="btn btn-sm btn-outline-light ms-md-3" type="button">Tema escuro</button>
     </div> 
   </div> 
 </nav>
@@ -86,7 +86,8 @@ Cancelar" width="800" height="500">
     <section id="contato">
         <h2>Contato</h2>
 <p>Quer usar o ReservaFácil na sua escola ou biblioteca? Mande uma mensagem.</p> 
-        <form method="get"> 
+        <div id="mensagem-contato" class="alert d-none" role="alert" aria-live="polite"></div>
+        <form id="form-contato" method="get" novalidate> 
         <div> 
             <label for="nome">Nome completo</label> 
             <input type="text" id="nome" name="nome" required minlength="3" autocomplete="name"> 
